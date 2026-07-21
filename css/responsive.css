@@ -1,0 +1,182 @@
+/* ==========================================
+   MediCare Plus - Responsive Stylesheet
+   ========================================== */
+
+/* Large Devices (992px - 1199px) */
+@media (max-width: 1199px) {
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero{
+    padding:90px 0;
+}
+
+.card img{
+    height:220px;
+}
+
+}
+
+/* Medium Devices (768px - 991px) */
+
+@media (max-width:991px){
+
+.navbar-nav{
+    text-align:center;
+    margin-top:20px;
+}
+
+.nav-link{
+    margin:10px 0;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 0;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero img{
+    margin-top:40px;
+}
+
+section{
+    padding:60px 0;
+}
+
+.card{
+    margin-bottom:30px;
+}
+
+}
+
+/* Small Devices (576px - 767px) */
+
+@media (max-width:767px){
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.hero .btn{
+    width:100%;
+    margin-bottom:15px;
+}
+
+.stats-box{
+    margin-bottom:30px;
+}
+
+.card img{
+    height:200px;
+}
+
+.doctor-card img{
+    height:280px;
+}
+
+footer{
+    text-align:center;
+}
+
+footer .col-md-4{
+    margin-bottom:30px;
+}
+
+}
+
+/* Extra Small Devices */
+
+@media (max-width:575px){
+
+.navbar-brand{
+    font-size:22px;
+}
+
+.hero{
+    padding:60px 0;
+}
+
+.hero h1{
+    font-size:28px;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+section h2{
+    font-size:28px;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.card h4{
+    font-size:20px;
+}
+
+.stats-box h2{
+    font-size:36px;
+}
+
+.btn{
+    width:100%;
+}
+
+}
+
+/* Extra Large Screens */
+
+@media (min-width:1400px){
+
+.container{
+    max-width:1320px;
+}
+
+.hero h1{
+    font-size:64px;
+}
+
+}
+
+/* Smooth Images */
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+/* Responsive Tables */
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+/* Responsive Forms */
+
+input,
+textarea,
+select{
+
+font-size:16px;
+
+}
+
+/* Prevent Overflow */
+
+body{
+
+overflow-x:hidden;
+
+}
